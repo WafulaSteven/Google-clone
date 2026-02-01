@@ -1,0 +1,44 @@
+.main{
+    margin-top: 100px;
+    text-align: center;
+}
+
+.search{
+    width: 400px;
+    display: block;
+    margin-top: 20px;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 24px;
+    border: 1px solid #dfe1e5;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 30px;
+    padding-right: 30px;
+    height: 24px;
+}
+
+.logo{
+    width: 300px;
+    display: block;  
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 20px;
+}
+
+
+.btn{
+    margin-top: 30px;
+    padding-left: 16px;
+    padding-right: 16px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    background-color: #dfe1e5;
+    border-radius: 5px;
+    font-size: 14px;
+    border: none;
+    font-size: 19px;
+    font-family: Arial, sans-serif;
+    
+}
+
